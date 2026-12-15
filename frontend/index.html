@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PROJECTVERSE — Kajal Gupta | Software Developer &amp; AI/ML Portfolio</title>
+  <meta name="description" content="PROJECTVERSE & Portfolio of Kajal Gupta — B.Tech CSAIML student at JUET, Guna. Explore Arduino robotics demos, Career Catalyst, technical skills, and AI certifications." />
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/theme.js"></script>
+</head>
+<body>
+  <div id="scrollProgressBar" class="pv-scroll-progress" aria-hidden="true"></div>
+  <div class="pv-ambient-bg" aria-hidden="true">
+    <div class="pv-orb pv-orb-1"></div>
+    <div class="pv-orb pv-orb-2"></div>
+    <div class="pv-orb pv-orb-3"></div>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg sticky-top pv-navbar py-2" aria-label="Primary Navigation">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2 fw-bold" href="index.html">
+        <span class="pv-brand-badge">KG</span>
+        <span>PROJECT<span class="text-gradient">VERSE</span></span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-2">
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="submit-project.html">Submit Project</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+        <div class="d-flex align-items-center gap-2 flex-wrap">
+          <button type="button" class="btn btn-outline-primary btn-sm rounded-pill px-3" data-bs-toggle="offcanvas" data-bs-target="#profileOffcanvas">
+            <i class="bi bi-person-badge me-1"></i>Snapshot
+          </button>
+          <button type="button" id="themeToggleBtn" class="btn btn-outline-secondary btn-sm rounded-pill px-3" aria-label="Toggle theme"></button>
+          <div id="navAuthMount" class="d-flex align-items-center gap-2"></div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <!-- Hero Section -->
+    <header class="pv-hero">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-7 reveal-on-scroll">
+            <div class="d-flex flex-wrap align-items-center gap-2 mb-3">
+              <span class="pv-status-pill">
+                <span class="pv-pulse-dot"></span>
+                Open to Internship Opportunities · 2nd Year, 3rd Sem
+              </span>
+              <span class="pv-code-pill">B.Tech CSAIML · JUET, Guna</span>
+            </div>
+
+            <h1 class="display-4 fw-bold mb-2">
+              Hi, I'm <span class="text-gradient">Kajal Gupta</span>.
+            </h1>
+            <p class="fs-4 fw-semibold text-body-secondary mb-3">
+              <span class="pv-typewriter-wrap">
+                <span data-typewriter='["Software Developer", "AI/ML Enthusiast", "Frontend Engineer", "Robotics Builder"]'>Software Developer</span>
+                <span class="pv-cursor" aria-hidden="true"></span>
+              </span>
+            </p>
+            <p class="lead text-body-secondary mb-4">
+              Welcome to <strong>PROJECTVERSE</strong> — my full-stack engineering portfolio and project showcase platform.
+              I build responsive Bootstrap &amp; JavaScript web interfaces, explore Python, C++, and Data Structures, and engineer Arduino hardware robotics.
+            </p>
+
+            <div class="d-flex flex-wrap gap-3 mb-4">
+              <a href="projects.html" class="btn btn-pv-gradient btn-lg rounded-pill px-4">
+                Explore Projects <i class="bi bi-arrow-right ms-1"></i>
+              </a>
+              <button type="button" class="btn btn-outline-primary btn-lg rounded-pill px-4" data-bs-toggle="offcanvas" data-bs-target="#profileOffcanvas">
+                <i class="bi bi-file-earmark-person me-1"></i> Quick Profile
+              </button>
+              <a href="contact.html" class="btn btn-outline-secondary btn-lg rounded-pill px-4">
+                Contact Me
+              </a>
+            </div>
+
+            <div class="row g-3 pt-2">
+              <div class="col-sm-4">
+                <div class="pv-card-static p-3 h-100">
+                  <small class="text-body-secondary d-block">Location</small>
+                  <strong class="small"><i class="bi bi-geo-alt-fill text-primary me-1"></i>Indore, MP, India</strong>
+                </div>
+              </div>
+              <div class="col-sm-4">
+                <div class="pv-card-static p-3 h-100">
+                  <small class="text-body-secondary d-block">University</small>
+                  <strong class="small"><i class="bi bi-mortarboard-fill text-primary me-1"></i>JUET, Guna</strong>
+                </div>
+              </div>
+              <div class="col-sm-4">
+                <div class="pv-card-static p-3 h-100">
+                  <small class="text-body-secondary d-block">Career Targets</small>
+                  <strong class="small"><i class="bi bi-stars text-primary me-1"></i>Google · Microsoft · Amazon</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-5 reveal-on-scroll delay-2">
+            <div class="pv-portrait-wrapper">
+              <div class="pv-portrait-ring">
+                <img src="images/profile-photo.jpg" alt="Portrait of Kajal Gupta, B.Tech CSAIML student" />
+              </div>
+              <div class="pv-portrait-badge p-2 px-3 d-inline-flex align-items-center gap-2">
+                <span class="badge rounded-pill text-bg-success"><i class="bi bi-check-circle-fill me-1"></i>CSAIML</span>
+                <span class="small fw-semibold">Web · Python · C++ · Robotics</span>
+              </div>
+            </div>
+            <div class="d-flex justify-content-center flex-wrap gap-2 mt-4">
+              <a href="https://github.com/kg414426900" target="_blank" rel="noopener noreferrer" class="btn btn-outline-secondary btn-sm rounded-pill px-3">
+                <i class="bi bi-github me-1"></i> GitHub
+              </a>
+              <a href="https://www.linkedin.com/in/kajal-gupta-7a48ba375" target="_blank" rel="noopener noreferrer" class="btn btn-outline-secondary btn-sm rounded-pill px-3">
+                <i class="bi bi-linkedin me-1 text-primary"></i> LinkedIn
+              </a>
+              <a href="mailto:kg414426@gmail.com" class="btn btn-outline-secondary btn-sm rounded-pill px-3">
+                <i class="bi bi-envelope-fill me-1 text-danger"></i> Email
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Quick Stats Strip -->
+    <section class="py-4">
+      <div class="container">
+        <div class="row g-3 text-center reveal-on-scroll">
+          <div class="col-6 col-md-3">
+            <div class="pv-card p-3 p-md-4 h-100">
+              <div class="fs-2 fw-bold text-gradient" data-count-to="15" data-count-suffix="+">0</div>
+              <div class="small text-body-secondary">Technical Skills</div>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="pv-card p-3 p-md-4 h-100">
+              <div class="fs-2 fw-bold text-gradient" id="homeProjectStatCount" data-count-to="3" data-count-suffix="+">0</div>
+              <div class="small text-body-secondary">Showcase Builds</div>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="pv-card p-3 p-md-4 h-100">
+              <div class="fs-2 fw-bold text-gradient" data-count-to="2" data-count-suffix="">0</div>
+              <div class="small text-body-secondary">Verified AI Certificates</div>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="pv-card p-3 p-md-4 h-100">
+              <div class="fs-2 fw-bold text-gradient" data-count-to="100" data-count-suffix="%">0</div>
+              <div class="small text-body-secondary">Hands-On Dedication</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Engineering Pillars -->
+    <section class="py-5">
+      <div class="container">
+        <div class="text-center mx-auto mb-5 reveal-on-scroll" style="max-width: 660px;">
+          <span class="pv-code-pill">CORE CAPABILITIES</span>
+          <h2 class="h2 fw-bold mt-2 mb-2">What I Build &amp; Focus On</h2>
+          <p class="text-body-secondary mb-0">
+            Combining clean frontend design, strong CS fundamentals, and hardware-software curiosity.
+          </p>
+        </div>
+        <div id="homePillarsGrid" class="row g-4"></div>
+      </div>
+    </section>
+
+    <!-- About & Academic Journey Timeline -->
+    <section id="about" class="py-5 pv-section-soft">
+      <div class="container">
+        <div class="row g-4 align-items-stretch reveal-on-scroll">
+          <div class="col-lg-6">
+            <div class="pv-card-static p-4 p-md-5 h-100 d-flex flex-column justify-content-between">
+              <div>
+                <span class="pv-code-pill">ABOUT ME</span>
+                <h2 class="h3 fw-bold mt-2 mb-3">Engineering Ideas into Practical Reality</h2>
+                <p class="text-body-secondary">
+                  I am <strong>Kajal Gupta</strong>, a B.Tech student specializing in Computer Science and Artificial Intelligence
+                  &amp; Machine Learning at <strong>Jaypee University of Engineering and Technology (JUET), Guna</strong>.
+                </p>
+                <p class="text-body-secondary">
+                  My learning journey spans responsive web UI engineering with Bootstrap 5 &amp; JavaScript, foundational programming in Python and C++,
+                  Data Structures &amp; OOP, and hands-on robotics experiments with Arduino.
+                </p>
+                <p class="text-body-secondary mb-4">
+                  I thrive in hackathons, collaborative team builds, and structured problem solving while working toward software engineering roles at
+                  <strong>Google, Microsoft, and Amazon</strong>.
+                </p>
+              </div>
+              <div class="border-top pt-3 d-flex flex-wrap justify-content-between align-items-center gap-2">
+                <div class="small">
+                  <span class="text-body-secondary">Current Status:</span>
+                  <strong class="text-success ms-1">Open for Internships</strong>
+                </div>
+                <a href="contact.html" class="btn btn-sm btn-outline-primary rounded-pill px-3">Request Resume / Connect</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="pv-card-static p-4 p-md-5 h-100">
+              <span class="pv-code-pill">TIMELINE</span>
+              <h3 class="h4 fw-bold mt-2 mb-4">Education &amp; Milestones</h3>
+              <div id="homeJourneyTimeline" class="pv-timeline"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Technical Skills with Bootstrap Nav Pills -->
+    <section id="skills" class="py-5">
+      <div class="container">
+        <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-4 reveal-on-scroll">
+          <div>
+            <span class="pv-code-pill">TECH STACK</span>
+            <h2 class="h2 fw-bold mt-2 mb-1">Technical Skills Matrix</h2>
+            <p class="text-body-secondary mb-0">Filter by domain tabs or click any skill chip to inspect how I apply it.</p>
+          </div>
+          <div id="skillFocusBadge" class="alert alert-primary py-2 px-3 mb-0 small rounded-pill d-flex align-items-center gap-2">
+            <i class="bi bi-lightbulb-fill"></i>
+            <span id="skillFocusText">Click any skill chip below to inspect focus details.</span>
+          </div>
+        </div>
+
+        <ul class="nav nav-pills pv-pills gap-2 mb-4 reveal-on-scroll" id="skillTabs" role="tablist">
+          <li class="nav-item" role="presentation">
+            <button class="nav-link active" data-skill-filter="all" type="button" role="tab">All Domains</button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" data-skill-filter="Frontend Development" type="button" role="tab">Frontend</button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" data-skill-filter="Programming & CS Core" type="button" role="tab">CS &amp; Programming</button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" data-skill-filter="AI/ML, Database & Tools" type="button" role="tab">AI/ML &amp; Tools</button>
+          </li>
+        </ul>
+
+        <div id="homeSkillsGrid" class="row g-4"></div>
+      </div>
+    </section>
+
+    <!-- Featured Projects Showcase -->
+    <section id="featured-projects" class="py-5 pv-section-soft">
+      <div class="container">
+        <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-4 reveal-on-scroll">
+          <div>
+            <span class="pv-code-pill">PORTFOLIO SHOWCASE</span>
+            <h2 class="h2 fw-bold mt-2 mb-1">Featured Projects</h2>
+            <p class="text-body-secondary mb-0">Hardware robotics, collaborative student portals, and full-stack Bootstrap builds.</p>
+          </div>
+          <a href="projects.html" class="btn btn-outline-primary rounded-pill px-4">
+            Open Full Explorer <i class="bi bi-arrow-right ms-1"></i>
+          </a>
+        </div>
+
+        <div id="homeFeaturedProjects" class="row g-4"></div>
+      </div>
+    </section>
+
+    <!-- Robotics Media Carousel -->
+    <section class="py-5">
+      <div class="container">
+        <div class="row g-4 align-items-center reveal-on-scroll">
+          <div class="col-lg-5">
+            <span class="pv-code-pill">HARDWARE IN ACTION</span>
+            <h2 class="h2 fw-bold mt-2 mb-3">Arduino Line-Following Robot Car</h2>
+            <p class="text-body-secondary">
+              Beyond web software, I enjoy hands-on hardware engineering. Swipe through our robot assembly photos and live track-testing video clips.
+            </p>
+            <ul class="list-unstyled d-grid gap-2 small text-body-secondary mb-4">
+              <li><i class="bi bi-check2-circle text-success me-2"></i>IR sensor calibration and track-following logic</li>
+              <li><i class="bi bi-check2-circle text-success me-2"></i>Multi-angle hardware prototyping &amp; chassis testing</li>
+              <li><i class="bi bi-check2-circle text-success me-2"></i>Live video demonstrations available right here</li>
+            </ul>
+            <a href="projects.html" class="btn btn-pv-gradient rounded-pill px-4">
+              <i class="bi bi-play-circle me-1"></i> View All Robotics Media
+            </a>
+          </div>
+          <div class="col-lg-7">
+            <div id="roboticsCarousel" class="carousel slide pv-carousel pv-card-static p-2" data-bs-ride="false">
+              <div class="carousel-indicators">
+                <button type="button" data-bs-target="#roboticsCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Robot Photo 1"></button>
+                <button type="button" data-bs-target="#roboticsCarousel" data-bs-slide-to="1" aria-label="Robot Photo 2"></button>
+                <button type="button" data-bs-target="#roboticsCarousel" data-bs-slide-to="2" aria-label="Robot Demo Video 1"></button>
+                <button type="button" data-bs-target="#roboticsCarousel" data-bs-slide-to="3" aria-label="Robot Demo Video 2"></button>
+              </div>
+              <div class="carousel-inner rounded-4 overflow-hidden">
+                <div class="carousel-item active">
+                  <img src="images/robot-photo-1.jpg" alt="Arduino Line-Following Robot Car Build 1" />
+                  <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-75 rounded-3 px-3 py-2">
+                    <h5 class="h6 fw-bold mb-0 text-white">Arduino Robot Chassis &amp; Wiring</h5>
+                    <small class="text-light">Hardware assembly &amp; sensor placement</small>
+                  </div>
+                </div>
+                <div class="carousel-item">
+                  <img src="images/robot-photo-2.jpg" alt="Arduino Line-Following Robot Car Build 2" />
+                  <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-75 rounded-3 px-3 py-2">
+                    <h5 class="h6 fw-bold mb-0 text-white">Hardware Testing Bench</h5>
+                    <small class="text-light">Sensor array calibration &amp; motor driver setup</small>
+                  </div>
+                </div>
+                <div class="carousel-item">
+                  <video src="images/robot-video-1.mp4" controls muted playsinline></video>
+                </div>
+                <div class="carousel-item">
+                  <video src="images/robot-video-2.mp4" controls muted playsinline></video>
+                </div>
+              </div>
+              <button class="carousel-control-prev" type="button" data-bs-target="#roboticsCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon bg-dark bg-opacity-75 rounded-circle p-3" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+              </button>
+              <button class="carousel-control-next" type="button" data-bs-target="#roboticsCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon bg-dark bg-opacity-75 rounded-circle p-3" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certificates Section -->
+    <section id="certificates" class="py-5 pv-section-soft">
+      <div class="container">
+        <div class="mb-4 reveal-on-scroll">
+          <span class="pv-code-pill">CREDENTIALS</span>
+          <h2 class="h2 fw-bold mt-2 mb-1">Certificates &amp; Achievements</h2>
+          <p class="text-body-secondary mb-0">Click any certificate to inspect the full-resolution credential.</p>
+        </div>
+        <div id="homeCertificatesGrid" class="row g-4"></div>
+      </div>
+    </section>
+
+    <!-- FAQ Accordion & CTA -->
+    <section class="py-5">
+      <div class="container">
+        <div class="row g-5 align-items-start reveal-on-scroll">
+          <div class="col-lg-6">
+            <span class="pv-code-pill">QUICK ANSWERS</span>
+            <h2 class="h3 fw-bold mt-2 mb-3">Frequently Asked Questions</h2>
+            <div class="accordion pv-accordion" id="pvFaqAccordion"></div>
+          </div>
+          <div class="col-lg-6">
+            <div class="pv-card-static p-4 p-md-5 text-center h-100 d-flex flex-column justify-content-center">
+              <div class="d-flex justify-content-center mb-3" data-mascot-slot></div>
+              <h2 class="h3 fw-bold">Want to Collaborate or Share a Project?</h2>
+              <p class="text-body-secondary mb-4">
+                Sign in to PROJECTVERSE to manage builds in your Dashboard, publish new projects, or message Kajal directly for internships and hackathons.
+              </p>
+              <div class="d-flex justify-content-center flex-wrap gap-3">
+                <a href="signup.html" class="btn btn-pv-gradient rounded-pill px-4">Create Free Account</a>
+                <a href="contact.html" class="btn btn-outline-secondary rounded-pill px-4">Message Kajal</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Multi-Column Bootstrap Footer -->
+  <footer class="pv-footer py-5 mt-4">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-5">
+          <a class="navbar-brand d-inline-flex align-items-center gap-2 fw-bold fs-5 mb-2 text-decoration-none" href="index.html">
+            <span class="pv-brand-badge">KG</span>
+            <span>PROJECT<span class="text-gradient">VERSE</span></span>
+          </a>
+          <p class="small text-body-secondary mb-3" style="max-width: 360px;">
+            Full-stack Bootstrap 5.3 portfolio &amp; project showcase built by <strong>Kajal Gupta</strong>, B.Tech CSAIML student at JUET, Guna.
+          </p>
+          <div class="d-flex gap-2">
+            <a href="https://github.com/kg414426900" target="_blank" rel="noopener noreferrer" class="btn btn-outline-secondary btn-sm rounded-circle" aria-label="GitHub"><i class="bi bi-github"></i></a>
+            <a href="https://www.linkedin.com/in/kajal-gupta-7a48ba375" target="_blank" rel="noopener noreferrer" class="btn btn-outline-secondary btn-sm rounded-circle" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="mailto:kg414426@gmail.com" class="btn btn-outline-secondary btn-sm rounded-circle" aria-label="Email"><i class="bi bi-envelope-fill"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <h6 class="fw-bold mb-3">Platform</h6>
+          <ul class="list-unstyled d-grid gap-2 small">
+            <li><a href="index.html" class="text-decoration-none text-body-secondary">Home</a></li>
+            <li><a href="projects.html" class="text-decoration-none text-body-secondary">Projects Explorer</a></li>
+            <li><a href="submit-project.html" class="text-decoration-none text-body-secondary">Submit Project</a></li>
+            <li><a href="dashboard.html" class="text-decoration-none text-body-secondary">Developer Dashboard</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-4">
+          <h6 class="fw-bold mb-3">Connect</h6>
+          <ul class="list-unstyled d-grid gap-2 small text-body-secondary">
+            <li><i class="bi bi-geo-alt me-2 text-primary"></i>Indore, Madhya Pradesh, India</li>
+            <li><i class="bi bi-mortarboard me-2 text-primary"></i>JUET, Guna (B.Tech CSAIML)</li>
+            <li><i class="bi bi-envelope me-2 text-primary"></i><a href="mailto:kg414426@gmail.com" class="text-decoration-none text-body-secondary">kg414426@gmail.com</a></li>
+            <li><a href="contact.html" class="btn btn-sm btn-outline-primary rounded-pill mt-1">Send a Direct Message</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-top mt-4 pt-3 d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2 small text-body-secondary">
+        <span>&copy; 2026 PROJECTVERSE · Built with Bootstrap 5.3 &amp; Node.js</span>
+        <span>Kajal Gupta</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Quick Profile Offcanvas Drawer -->
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="profileOffcanvas" aria-labelledby="profileOffcanvasLabel">
+    <div class="offcanvas-header border-bottom">
+      <div class="d-flex align-items-center gap-2">
+        <span class="pv-brand-badge">KG</span>
+        <div>
+          <h5 class="offcanvas-title fw-bold mb-0" id="profileOffcanvasLabel">Kajal Gupta</h5>
+          <small class="text-body-secondary">Quick Resume Snapshot</small>
+        </div>
+      </div>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body">
+      <div class="text-center mb-4">
+        <img src="images/profile-photo.jpg" alt="Kajal Gupta" class="rounded-circle object-fit-cover border border-3 border-primary mb-2" width="96" height="96" style="object-position: top center;" />
+        <h6 class="fw-bold mb-0">Software Developer &amp; AI/ML Enthusiast</h6>
+        <small class="text-body-secondary">B.Tech CSAIML · JUET, Guna (2nd Year, 3rd Sem)</small>
+      </div>
+      <h6 class="fw-bold small text-uppercase text-body-secondary mb-2">Core Stack</h6>
+      <div class="d-flex flex-wrap gap-1 mb-4">
+        <span class="pv-code-pill">HTML5</span>
+        <span class="pv-code-pill">CSS3</span>
+        <span class="pv-code-pill">Bootstrap 5</span>
+        <span class="pv-code-pill">JavaScript</span>
+        <span class="pv-code-pill">React.js</span>
+        <span class="pv-code-pill">Python</span>
+        <span class="pv-code-pill">C++</span>
+        <span class="pv-code-pill">MySQL</span>
+        <span class="pv-code-pill">Git &amp; GitHub</span>
+      </div>
+      <h6 class="fw-bold small text-uppercase text-body-secondary mb-2">Certifications</h6>
+      <ul class="list-group list-group-flush small mb-4">
+        <li class="list-group-item px-0"><strong>AI for Beginners</strong> — HP LIFE (Dec 2026)</li>
+        <li class="list-group-item px-0"><strong>Yuva AI for All</strong> — NASSCOM / INDIAai (Nov 2026)</li>
+      </ul>
+      <div class="d-grid gap-2">
+        <a href="projects.html" class="btn btn-pv-gradient rounded-pill">Explore Projects</a>
+        <a href="contact.html" class="btn btn-outline-primary rounded-pill">Contact for Internships</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Shared Bootstrap Media & Project Detail Modal -->
+  <div class="modal fade" id="pvMediaModal" tabindex="-1" aria-labelledby="pvMediaModalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content rounded-4">
+        <div class="modal-header">
+          <div>
+            <h5 class="modal-title fw-bold" id="pvMediaModalTitle">Preview</h5>
+            <small id="pvMediaModalSubtitle" class="text-body-secondary"></small>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body" id="pvMediaModalBody"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", async () => {
+      const { pillars, skills, journey, certificates, faqs } = window.KAJAL_PORTFOLIO;
+      const esc = window.PVApp.escapeHtml;
+
+      // Render Pillars
+      document.getElementById("homePillarsGrid").innerHTML = pillars.map((p, idx) => `
+        <div class="col-md-4 reveal-on-scroll delay-${idx + 1}">
+          <div class="pv-card p-4 h-100">
+            <div class="d-flex align-items-center justify-content-between mb-3">
+              <div class="pv-icon-box"><i class="bi ${p.icon}"></i></div>
+              <span class="pv-code-pill">${esc(p.badge)}</span>
+            </div>
+            <h3 class="h5 fw-bold mb-2">${esc(p.title)}</h3>
+            <p class="small text-body-secondary mb-0">${esc(p.description)}</p>
+          </div>
+        </div>
+      `).join("");
+
+      // Render Journey Timeline
+      document.getElementById("homeJourneyTimeline").innerHTML = journey.map((item) => `
+        <div class="pv-timeline-item">
+          <span class="pv-timeline-dot"></span>
+          <span class="pv-code-pill mb-1">${esc(item.period)}</span>
+          <h4 class="h6 fw-bold mb-1">${esc(item.title)}</h4>
+          <div class="small fw-semibold text-primary mb-1">${esc(item.org)}</div>
+          <p class="small text-body-secondary mb-0">${esc(item.details)}</p>
+        </div>
+      `).join("");
+
+      // Render Skills with Category Filter Pills
+      const skillsGrid = document.getElementById("homeSkillsGrid");
+      const focusText = document.getElementById("skillFocusText");
+
+      function renderSkills(filterCat = "all") {
+        const list = filterCat === "all" ? skills : skills.filter((c) => c.category === filterCat);
+        skillsGrid.innerHTML = list.map((cat) => `
+          <div class="${list.length === 1 ? "col-12" : "col-md-4"}">
+            <div class="pv-card p-4 h-100">
+              <div class="d-flex align-items-center justify-content-between mb-3">
+                <div class="d-flex align-items-center gap-2">
+                  <span class="badge rounded-3 text-bg-${cat.color} p-2"><i class="bi ${cat.icon} fs-5"></i></span>
+                  <h3 class="h5 fw-bold mb-0">${esc(cat.category)}</h3>
+                </div>
+                <span class="small fw-semibold text-body-secondary">${cat.proficiency}%</span>
+              </div>
+              <div class="progress mb-3" style="height: 7px;" role="progressbar" aria-label="${esc(cat.category)} proficiency" aria-valuenow="${cat.proficiency}" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar pv-progress-bar" style="width: ${cat.proficiency}%"></div>
+              </div>
+              <div class="d-flex flex-wrap gap-2">
+                ${cat.items.map((item) => `
+                  <button type="button" class="pv-skill-chip" data-skill-note="${esc(item.name + ': ' + item.note)}">
+                    ${esc(item.name)}
+                  </button>
+                `).join("")}
+              </div>
+            </div>
+          </div>
+        `).join("");
+
+        skillsGrid.querySelectorAll(".pv-skill-chip").forEach((chip) => {
+          chip.addEventListener("click", () => {
+            skillsGrid.querySelectorAll(".pv-skill-chip").forEach((c) => c.classList.remove("is-active"));
+            chip.classList.add("is-active");
+            focusText.textContent = chip.getAttribute("data-skill-note");
+          });
+        });
+      }
+
+      document.querySelectorAll("#skillTabs [data-skill-filter]").forEach((tab) => {
+        tab.addEventListener("click", () => {
+          document.querySelectorAll("#skillTabs [data-skill-filter]").forEach((t) => t.classList.remove("active"));
+          tab.classList.add("active");
+          renderSkills(tab.getAttribute("data-skill-filter"));
+        });
+      });
+      renderSkills("all");
+
+      // Render Featured Projects
+      const projects = await window.PVApp.fetchProjects();
+      const statEl = document.getElementById("homeProjectStatCount");
+      if (statEl) statEl.setAttribute("data-count-to", String(projects.length));
+
+      const featMount = document.getElementById("homeFeaturedProjects");
+      featMount.innerHTML = projects.slice(0, 3).map((p, idx) => `
+        <div class="col-md-6 col-lg-4 reveal-on-scroll delay-${idx % 3 + 1}">
+          <div class="pv-card h-100 d-flex flex-column">
+            <div class="pv-thumb-wrap">
+              <img src="${esc(window.PVApp.getProjectCover(p))}" class="pv-project-thumb" alt="${esc(p.title)}" />
+            </div>
+            <div class="p-4 d-flex flex-column flex-grow-1">
+              <div class="d-flex justify-content-between align-items-center mb-2 gap-2">
+                <span class="pv-code-pill">${esc(p.category)}</span>
+                <small class="text-body-secondary">${esc(p.status || "Project")}</small>
+              </div>
+              <h3 class="h5 fw-bold">${esc(p.title)}</h3>
+              <p class="small text-body-secondary flex-grow-1">${esc(p.description)}</p>
+              <div class="d-flex flex-wrap gap-1 mb-3">
+                ${(p.techTags || []).slice(0, 4).map((t) => `<span class="badge text-bg-secondary bg-opacity-25 text-body fw-normal">${esc(t)}</span>`).join("")}
+              </div>
+              <div class="d-flex gap-2">
+                <button type="button" class="btn btn-pv-gradient btn-sm rounded-pill flex-grow-1 inspect-home-proj" data-id="${esc(p.id)}">
+                  <i class="bi bi-eye me-1"></i> Inspect Details
+                </button>
+                <a href="projects.html" class="btn btn-outline-secondary btn-sm rounded-pill" aria-label="All projects">
+                  <i class="bi bi-grid"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      `).join("");
+
+      featMount.querySelectorAll(".inspect-home-proj").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const proj = projects.find((item) => item.id === btn.getAttribute("data-id"));
+          window.PVApp.openProjectModal(proj);
+        });
+      });
+
+      // Render Certificates
+      const certMount = document.getElementById("homeCertificatesGrid");
+      certMount.innerHTML = certificates.map((c, idx) => `
+        <div class="col-md-6 reveal-on-scroll delay-${idx + 1}">
+          <div class="pv-card p-3 p-md-4 h-100">
+            <div class="row g-3 align-items-center">
+              <div class="col-sm-5">
+                <img src="${esc(c.image)}" alt="${esc(c.title)}" class="pv-cert-img cert-preview-trigger" data-cert-id="${c.id}" />
+              </div>
+              <div class="col-sm-7">
+                <span class="badge text-bg-primary mb-2">${esc(c.date)}</span>
+                <h3 class="h5 fw-bold mb-1">${esc(c.title)}</h3>
+                <p class="small fw-semibold text-primary mb-2">${esc(c.issuer)}</p>
+                <p class="small text-body-secondary mb-3">${esc(c.description)}</p>
+                <button type="button" class="btn btn-sm btn-outline-primary rounded-pill cert-preview-trigger" data-cert-id="${c.id}">
+                  <i class="bi bi-arrows-fullscreen me-1"></i> View Certificate
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      `).join("");
+
+      certMount.querySelectorAll(".cert-preview-trigger").forEach((el) => {
+        el.addEventListener("click", () => {
+          const cert = certificates.find((item) => item.id === el.getAttribute("data-cert-id"));
+          if (!cert) return;
+          window.PVApp.openMediaModal({
+            title: cert.title,
+            subtitle: `${cert.issuer} · ${cert.date} · ID: ${cert.credentialId}`,
+            htmlBody: `<img src="${cert.image}" class="img-fluid rounded-3 w-100" alt="${esc(cert.title)}"><p class="mt-3 mb-0 small text-body-secondary">${esc(cert.description)}</p>`
+          });
+        });
+      });
+
+      // Render FAQ Accordion
+      document.getElementById("pvFaqAccordion").innerHTML = faqs.map((item, idx) => `
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button ${idx === 0 ? "" : "collapsed"}" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse${idx}" aria-expanded="${idx === 0 ? "true" : "false"}">
+              ${esc(item.q)}
+            </button>
+          </h3>
+          <div id="faqCollapse${idx}" class="accordion-collapse collapse ${idx === 0 ? "show" : ""}" data-bs-parent="#pvFaqAccordion">
+            <div class="accordion-body small text-body-secondary">${esc(item.a)}</div>
+          </div>
+        </div>
+      `).join("");
+
+      document.querySelectorAll(".reveal-on-scroll:not(.is-visible)").forEach((el) => el.classList.add("is-visible"));
+    });
+  </script>
+</body>
+</html>

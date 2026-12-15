@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard — PROJECTVERSE | Kajal Gupta</title>
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/theme.js"></script>
+</head>
+<body>
+  <div id="scrollProgressBar" class="pv-scroll-progress" aria-hidden="true"></div>
+  <div class="pv-ambient-bg" aria-hidden="true">
+    <div class="pv-orb pv-orb-1"></div>
+    <div class="pv-orb pv-orb-2"></div>
+  </div>
+
+  <nav class="navbar navbar-expand-lg sticky-top pv-navbar py-2" aria-label="Primary Navigation">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2 fw-bold" href="index.html">
+        <span class="pv-brand-badge">KG</span>
+        <span>PROJECT<span class="text-gradient">VERSE</span></span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="submit-project.html">Submit Project</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+        <div class="d-flex align-items-center gap-2 flex-wrap">
+          <button type="button" id="themeToggleBtn" class="btn btn-outline-secondary btn-sm rounded-pill px-3" aria-label="Toggle theme"></button>
+          <div id="navAuthMount" class="d-flex align-items-center gap-2"></div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main class="py-5">
+    <div class="container">
+      <nav aria-label="breadcrumb" class="mb-3">
+        <ol class="breadcrumb small">
+          <li class="breadcrumb-item"><a href="index.html" class="text-decoration-none">Home</a></li>
+          <li class="breadcrumb-item active" aria-current="page">Dashboard</li>
+        </ol>
+      </nav>
+
+      <div id="dashPreviewNotice" class="alert alert-info d-none align-items-center justify-content-between rounded-4 mb-4">
+        <span><i class="bi bi-info-circle-fill me-2"></i>Viewing Portfolio Preview Mode. Sign in to unlock your Contact Inbox and personalized session.</span>
+        <a href="login.html" class="btn btn-sm btn-primary rounded-pill px-3">Login</a>
+      </div>
+
+      <!-- Profile Hero Banner -->
+      <div class="pv-card-static p-4 p-md-5 mb-4 reveal-on-scroll">
+        <div class="row align-items-center g-4">
+          <div class="col-md-auto text-center">
+            <img src="images/profile-photo.jpg" alt="Kajal Gupta" class="rounded-circle object-fit-cover border border-3 border-primary" width="96" height="96" style="object-position: top center;" />
+          </div>
+          <div class="col-md">
+            <span class="pv-code-pill">DEVELOPER DASHBOARD</span>
+            <h1 class="h2 fw-bold mt-2 mb-1" id="dashUserName">Kajal Gupta</h1>
+            <p class="text-body-secondary mb-2" id="dashUserRole">Software Developer &amp; AI/ML Enthusiast · B.Tech CSAIML (JUET, Guna)</p>
+            <div class="d-flex flex-wrap gap-2 small text-body-secondary">
+              <span><i class="bi bi-envelope me-1 text-primary"></i><span id="dashUserEmail">kg414426@gmail.com</span></span>
+              <span>·</span>
+              <span><i class="bi bi-geo-alt me-1 text-danger"></i>Indore, Madhya Pradesh, India</span>
+            </div>
+          </div>
+          <div class="col-md-auto">
+            <a href="submit-project.html" class="btn btn-pv-gradient rounded-pill px-4">
+              <i class="bi bi-plus-lg me-1"></i> Add Project
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Stats -->
+      <div class="row g-3 mb-4 reveal-on-scroll">
+        <div class="col-6 col-lg-3">
+          <div class="pv-card p-3">
+            <small class="text-body-secondary">Total Projects</small>
+            <div class="fs-2 fw-bold text-gradient" id="dashProjectCount">0</div>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="pv-card p-3">
+            <small class="text-body-secondary">Inbox Messages</small>
+            <div class="fs-2 fw-bold text-gradient" id="dashMessageCount">0</div>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="pv-card p-3">
+            <small class="text-body-secondary">Academic Year</small>
+            <div class="fs-5 fw-bold mt-1">2nd Yr · 3rd Sem</div>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="pv-card p-3">
+            <small class="text-body-secondary">Career Targets</small>
+            <div class="fs-6 fw-bold mt-2">Google · Microsoft · Amazon</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Dashboard Tabs (Projects + Inbox) -->
+      <ul class="nav nav-pills pv-pills gap-2 mb-3" id="dashTabs" role="tablist">
+        <li class="nav-item" role="presentation">
+          <button class="nav-link active" id="tabProjectsBtn" data-bs-toggle="pill" data-bs-target="#tabProjects" type="button" role="tab">
+            <i class="bi bi-kanban me-1"></i> Managed Projects
+          </button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" id="tabInboxBtn" data-bs-toggle="pill" data-bs-target="#tabInbox" type="button" role="tab">
+            <i class="bi bi-inbox me-1"></i> Contact Inbox
+          </button>
+        </li>
+      </ul>
+
+      <div class="tab-content">
+        <!-- Tab 1: Projects -->
+        <div class="tab-pane fade show active" id="tabProjects" role="tabpanel">
+          <div class="pv-card-static p-4">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+              <h2 class="h5 fw-bold mb-0">Managed Projects</h2>
+              <a href="projects.html" class="btn btn-sm btn-outline-primary rounded-pill">View Public Gallery</a>
+            </div>
+            <div class="table-responsive">
+              <table class="table align-middle mb-0">
+                <thead>
+                  <tr>
+                    <th>Project Title</th>
+                    <th>Category</th>
+                    <th>Status</th>
+                    <th>Tech Tags</th>
+                    <th class="text-end">Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="dashProjectsTableBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 2: Contact Messages -->
+        <div class="tab-pane fade" id="tabInbox" role="tabpanel">
+          <div class="pv-card-static p-4">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+              <h2 class="h5 fw-bold mb-0">Contact Inquiries</h2>
+              <a href="contact.html" class="btn btn-sm btn-outline-primary rounded-pill">Open Contact Page</a>
+            </div>
+            <div id="dashMessagesMount"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="pv-footer py-4 mt-5">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-3 small text-body-secondary">
+      <span>&copy; 2026 PROJECTVERSE · Kajal Gupta (JUET, Guna)</span>
+      <div class="d-flex gap-3">
+        <a href="index.html" class="text-decoration-none">Home</a>
+        <a href="projects.html" class="text-decoration-none">Projects</a>
+        <a href="submit-project.html" class="text-decoration-none">Submit</a>
+        <a href="contact.html" class="text-decoration-none">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Edit Project Modal -->
+  <div class="modal fade" id="editProjectModal" tabindex="-1" aria-labelledby="editProjectModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content rounded-4">
+        <div class="modal-header">
+          <h5 class="modal-title fw-bold" id="editProjectModalLabel">Edit Project</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <form id="editProjectForm">
+          <div class="modal-body d-grid gap-3">
+            <input type="hidden" id="editProjId" />
+            <div>
+              <label for="editProjTitle" class="form-label fw-semibold small">Project Title</label>
+              <input type="text" class="form-control" id="editProjTitle" required />
+            </div>
+            <div class="row g-2">
+              <div class="col-6">
+                <label for="editProjCategory" class="form-label fw-semibold small">Category</label>
+                <select class="form-select" id="editProjCategory">
+                  <option value="Web & AI/ML">Web &amp; AI/ML</option>
+                  <option value="Full Stack Web">Full Stack Web</option>
+                  <option value="Robotics & Hardware">Robotics &amp; Hardware</option>
+                  <option value="Python & Data Science">Python &amp; Data Science</option>
+                </select>
+              </div>
+              <div class="col-6">
+                <label for="editProjStatus" class="form-label fw-semibold small">Status</label>
+                <input type="text" class="form-control" id="editProjStatus" required />
+              </div>
+            </div>
+            <div>
+              <label for="editProjTags" class="form-label fw-semibold small">Tech Tags (comma-separated)</label>
+              <input type="text" class="form-control" id="editProjTags" />
+            </div>
+            <div>
+              <label for="editProjDesc" class="form-label fw-semibold small">Description</label>
+              <textarea class="form-control" id="editProjDesc" rows="3" required></textarea>
+            </div>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-outline-secondary rounded-pill" data-bs-dismiss="modal">Cancel</button>
+            <button type="submit" class="btn btn-pv-gradient rounded-pill px-4">Save Changes</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", async () => {
+      const esc = window.PVApp.escapeHtml;
+      const user = window.PVAuth.getCurrentUser();
+      if (!user) {
+        document.getElementById("dashPreviewNotice").classList.remove("d-none");
+        document.getElementById("dashPreviewNotice").classList.add("d-flex");
+      } else {
+        document.getElementById("dashUserName").textContent = user.name;
+        document.getElementById("dashUserEmail").textContent = user.email;
+        if (user.role) {
+          document.getElementById("dashUserRole").textContent = `${user.role} · ${user.university || "JUET, Guna"}`;
+        }
+      }
+
+      const tbody = document.getElementById("dashProjectsTableBody");
+      const countEl = document.getElementById("dashProjectCount");
+      const msgCountEl = document.getElementById("dashMessageCount");
+      const msgMount = document.getElementById("dashMessagesMount");
+      const editModalEl = document.getElementById("editProjectModal");
+      const editModal = bootstrap.Modal.getOrCreateInstance(editModalEl);
+      let currentProjects = [];
+
+      async function loadTable() {
+        currentProjects = await window.PVApp.fetchProjects();
+        countEl.textContent = currentProjects.length;
+        tbody.innerHTML = currentProjects.map((p) => `
+          <tr>
+            <td>
+              <strong class="d-block">${esc(p.title)}</strong>
+              <small class="text-body-secondary">${esc(p.author || "Kajal Gupta")}</small>
+            </td>
+            <td><span class="pv-code-pill">${esc(p.category || "Web")}</span></td>
+            <td><span class="badge text-bg-success bg-opacity-75">${esc(p.status || "Active")}</span></td>
+            <td>
+              <div class="d-flex flex-wrap gap-1">
+                ${(p.techTags || []).slice(0, 3).map((t) => `<span class="badge text-bg-secondary bg-opacity-25 text-body fw-normal">${esc(t)}</span>`).join("")}
+              </div>
+            </td>
+            <td class="text-end text-nowrap">
+              <a href="projects.html" class="btn btn-sm btn-outline-primary rounded-pill me-1">View</a>
+              <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill me-1 edit-proj-btn" data-id="${esc(p.id)}" aria-label="Edit project">
+                <i class="bi bi-pencil"></i>
+              </button>
+              <button type="button" class="btn btn-sm btn-outline-danger rounded-pill delete-proj-btn" data-id="${esc(p.id)}" aria-label="Delete project">
+                <i class="bi bi-trash"></i>
+              </button>
+            </td>
+          </tr>
+        `).join("");
+
+        tbody.querySelectorAll(".edit-proj-btn").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const proj = currentProjects.find((item) => item.id === btn.getAttribute("data-id"));
+            if (!proj) return;
+            document.getElementById("editProjId").value = proj.id;
+            document.getElementById("editProjTitle").value = proj.title || "";
+            document.getElementById("editProjCategory").value = proj.category || "Web & AI/ML";
+            document.getElementById("editProjStatus").value = proj.status || "";
+            document.getElementById("editProjTags").value = (proj.techTags || []).join(", ");
+            document.getElementById("editProjDesc").value = proj.description || "";
+            editModal.show();
+          });
+        });
+
+        tbody.querySelectorAll(".delete-proj-btn").forEach((btn) => {
+          btn.addEventListener("click", async () => {
+            const id = btn.getAttribute("data-id");
+            await window.PVApp.deleteProject(id);
+            window.PVApp.showToast("Project removed from dashboard.", "secondary");
+            loadTable();
+          });
+        });
+      }
+
+      document.getElementById("editProjectForm").addEventListener("submit", async (e) => {
+        e.preventDefault();
+        const id = document.getElementById("editProjId").value;
+        const payload = {
+          title: document.getElementById("editProjTitle").value.trim(),
+          category: document.getElementById("editProjCategory").value,
+          status: document.getElementById("editProjStatus").value.trim(),
+          techTags: document.getElementById("editProjTags").value.split(",").map((s) => s.trim()).filter(Boolean),
+          description: document.getElementById("editProjDesc").value.trim()
+        };
+        const res = await window.PVApp.updateProject(id, payload);
+        if (res.ok) {
+          editModal.hide();
+          window.PVApp.showToast("Project updated successfully!", "success");
+          loadTable();
+        }
+      });
+
+      async function loadMessages() {
+        if (!user) {
+          msgCountEl.textContent = "—";
+          msgMount.innerHTML = `
+            <div class="text-center py-4">
+              <p class="text-body-secondary mb-3">Sign in with your account to view contact messages saved on the backend.</p>
+              <a href="login.html" class="btn btn-pv-gradient btn-sm rounded-pill px-4">Login to View Inbox</a>
+            </div>
+          `;
+          return;
+        }
+        const res = await window.PVApp.fetchMessages();
+        const messages = res.messages || [];
+        msgCountEl.textContent = messages.length;
+        if (!messages.length) {
+          msgMount.innerHTML = `<p class="text-body-secondary text-center py-4 mb-0">No contact inquiries yet. Messages submitted from Contact page will appear here.</p>`;
+          return;
+        }
+        msgMount.innerHTML = `<div class="list-group list-group-flush">${messages.map((m) => `
+          <div class="list-group-item px-0 py-3 d-flex justify-content-between align-items-start gap-3">
+            <div>
+              <div class="fw-bold">${esc(m.subject)} <span class="badge text-bg-light text-dark border ms-1">${esc(m.name)}</span></div>
+              <div class="small text-primary mb-1">${esc(m.email)}</div>
+              <p class="small text-body-secondary mb-0">${esc(m.message)}</p>
+            </div>
+            <button type="button" class="btn btn-sm btn-outline-danger rounded-pill delete-msg-btn" data-id="${esc(m.id)}" aria-label="Delete message">
+              <i class="bi bi-trash"></i>
+            </button>
+          </div>
+        `).join("")}</div>`;
+
+        msgMount.querySelectorAll(".delete-msg-btn").forEach((btn) => {
+          btn.addEventListener("click", async () => {
+            await window.PVApp.deleteMessage(btn.getAttribute("data-id"));
+            window.PVApp.showToast("Message deleted.", "secondary");
+            loadMessages();
+          });
+        });
+      }
+
+      loadTable();
+      loadMessages();
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects Explorer — PROJECTVERSE | Kajal Gupta</title>
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/theme.js"></script>
+</head>
+<body>
+  <div id="scrollProgressBar" class="pv-scroll-progress" aria-hidden="true"></div>
+  <div class="pv-ambient-bg" aria-hidden="true">
+    <div class="pv-orb pv-orb-1"></div>
+    <div class="pv-orb pv-orb-2"></div>
+  </div>
+
+  <nav class="navbar navbar-expand-lg sticky-top pv-navbar py-2" aria-label="Primary Navigation">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2 fw-bold" href="index.html">
+        <span class="pv-brand-badge">KG</span>
+        <span>PROJECT<span class="text-gradient">VERSE</span></span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="projects.html">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="submit-project.html">Submit Project</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+        <div class="d-flex align-items-center gap-2 flex-wrap">
+          <button type="button" id="themeToggleBtn" class="btn btn-outline-secondary btn-sm rounded-pill px-3" aria-label="Toggle theme"></button>
+          <div id="navAuthMount" class="d-flex align-items-center gap-2"></div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main class="py-5">
+    <div class="container">
+      <nav aria-label="breadcrumb" class="mb-3">
+        <ol class="breadcrumb small">
+          <li class="breadcrumb-item"><a href="index.html" class="text-decoration-none">Home</a></li>
+          <li class="breadcrumb-item active" aria-current="page">Projects Explorer</li>
+        </ol>
+      </nav>
+
+      <div class="pv-card-static p-4 p-md-5 mb-4 reveal-on-scroll">
+        <div class="row align-items-center g-3">
+          <div class="col-md-8">
+            <span class="pv-code-pill">PROJECT EXPLORER</span>
+            <h1 class="display-6 fw-bold mt-2 mb-2">Explore <span class="text-gradient">Projects &amp; Robotics Demos</span></h1>
+            <p class="text-body-secondary mb-0">
+              Browse Kajal Gupta's robotics hardware prototypes, web portals, and community submissions.
+              Filter by category or inspect live demonstration videos.
+            </p>
+          </div>
+          <div class="col-md-4 d-flex align-items-center justify-content-md-end gap-3">
+            <span class="badge rounded-pill text-bg-primary px-3 py-2" id="projectCountBadge">0 Projects</span>
+            <a href="submit-project.html" class="btn btn-pv-gradient rounded-pill px-4">
+              <i class="bi bi-plus-lg me-1"></i> New Project
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="row g-3 align-items-center mb-4 reveal-on-scroll">
+        <div class="col-lg-8">
+          <div class="d-flex flex-wrap gap-2" id="projectCategoryFilters">
+            <button type="button" class="btn btn-sm btn-primary rounded-pill px-3 filter-btn active" data-filter="all">All Projects</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill px-3 filter-btn" data-filter="Robotics & Hardware">Robotics &amp; Hardware</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill px-3 filter-btn" data-filter="Web & AI/ML">Web &amp; AI/ML</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill px-3 filter-btn" data-filter="Full Stack Web">Full Stack Web</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill px-3 filter-btn" data-filter="Python & Data Science">Python &amp; Data Science</button>
+          </div>
+        </div>
+        <div class="col-lg-4">
+          <div class="input-group">
+            <span class="input-group-text"><i class="bi bi-search"></i></span>
+            <input type="search" id="projectSearchInput" class="form-control" placeholder="Search title, tech, or author..." />
+          </div>
+        </div>
+      </div>
+
+      <div id="projectsGridMount" class="row g-4"></div>
+    </div>
+  </main>
+
+  <footer class="pv-footer py-4 mt-5">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-3 small text-body-secondary">
+      <span>&copy; 2026 PROJECTVERSE · Kajal Gupta (JUET, Guna)</span>
+      <div class="d-flex gap-3">
+        <a href="index.html" class="text-decoration-none">Home</a>
+        <a href="submit-project.html" class="text-decoration-none">Submit</a>
+        <a href="dashboard.html" class="text-decoration-none">Dashboard</a>
+        <a href="contact.html" class="text-decoration-none">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div class="modal fade" id="pvMediaModal" tabindex="-1" aria-labelledby="pvMediaModalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content rounded-4">
+        <div class="modal-header">
+          <div>
+            <h5 class="modal-title fw-bold" id="pvMediaModalTitle">Project Details</h5>
+            <small id="pvMediaModalSubtitle" class="text-body-secondary"></small>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body" id="pvMediaModalBody"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", async () => {
+      const esc = window.PVApp.escapeHtml;
+      let allProjects = await window.PVApp.fetchProjects();
+      let activeFilter = "all";
+      let searchTerm = "";
+
+      const grid = document.getElementById("projectsGridMount");
+      const searchInput = document.getElementById("projectSearchInput");
+      const countBadge = document.getElementById("projectCountBadge");
+      const filterBtns = document.querySelectorAll(".filter-btn");
+
+      function render() {
+        const filtered = allProjects.filter((p) => {
+          const matchesCat = activeFilter === "all" || (p.category || "").toLowerCase().includes(activeFilter.toLowerCase());
+          const haystack = `${p.title} ${p.description} ${p.author} ${(p.techTags || []).join(" ")}`.toLowerCase();
+          const matchesSearch = !searchTerm || haystack.includes(searchTerm);
+          return matchesCat && matchesSearch;
+        });
+
+        countBadge.textContent = `${filtered.length} ${filtered.length === 1 ? "Project" : "Projects"}`;
+
+        if (!filtered.length) {
+          grid.innerHTML = `
+            <div class="col-12">
+              <div class="pv-card-static p-5 text-center">
+                <div class="d-flex justify-content-center mb-3">${window.PVApp.getMascotSVG("pv-mascot-inline")}</div>
+                <h3 class="h5 fw-bold">No matching projects found</h3>
+                <p class="text-body-secondary mb-3">Try clearing your search filter or submit a new project!</p>
+                <a href="submit-project.html" class="btn btn-pv-gradient rounded-pill px-4">Submit a Project</a>
+              </div>
+            </div>
+          `;
+          return;
+        }
+
+        grid.innerHTML = filtered.map((p) => `
+          <div class="col-md-6 col-lg-4">
+            <div class="pv-card h-100 d-flex flex-column">
+              <div class="pv-thumb-wrap">
+                <img src="${esc(window.PVApp.getProjectCover(p))}" class="pv-project-thumb" alt="${esc(p.title)}" />
+              </div>
+              <div class="p-4 d-flex flex-column flex-grow-1">
+                <div class="d-flex justify-content-between align-items-center mb-2 gap-2">
+                  <span class="pv-code-pill">${esc(p.category || "Project")}</span>
+                  <small class="text-body-secondary">${esc(p.status || "")}</small>
+                </div>
+                <h2 class="h5 fw-bold">${esc(p.title)}</h2>
+                <p class="small text-body-secondary flex-grow-1">${esc(p.description)}</p>
+                <div class="d-flex flex-wrap gap-1 mb-3">
+                  ${(p.techTags || []).map((t) => `<span class="badge text-bg-secondary bg-opacity-25 text-body fw-normal">${esc(t)}</span>`).join("")}
+                </div>
+                <div class="d-flex gap-2">
+                  <button type="button" class="btn btn-pv-gradient btn-sm rounded-pill flex-grow-1 inspect-project-btn" data-id="${esc(p.id)}">
+                    <i class="bi bi-eye me-1"></i> Details &amp; Media
+                  </button>
+                  ${p.githubUrl ? `<a href="${esc(p.githubUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-outline-secondary btn-sm rounded-pill" aria-label="GitHub"><i class="bi bi-github"></i></a>` : ""}
+                </div>
+              </div>
+            </div>
+          </div>
+        `).join("");
+
+        grid.querySelectorAll(".inspect-project-btn").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const proj = allProjects.find((item) => item.id === btn.getAttribute("data-id"));
+            window.PVApp.openProjectModal(proj);
+          });
+        });
+      }
+
+      filterBtns.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          filterBtns.forEach((b) => {
+            b.classList.remove("btn-primary", "active");
+            b.classList.add("btn-outline-secondary");
+          });
+          btn.classList.remove("btn-outline-secondary");
+          btn.classList.add("btn-primary", "active");
+          activeFilter = btn.getAttribute("data-filter");
+          render();
+        });
+      });
+
+      searchInput.addEventListener("input", (e) => {
+        searchTerm = e.target.value.trim().toLowerCase();
+        render();
+      });
+
+      render();
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Submit Project — PROJECTVERSE | Kajal Gupta</title>
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/theme.js"></script>
+</head>
+<body>
+  <div id="scrollProgressBar" class="pv-scroll-progress" aria-hidden="true"></div>
+  <div class="pv-ambient-bg" aria-hidden="true">
+    <div class="pv-orb pv-orb-1"></div>
+    <div class="pv-orb pv-orb-2"></div>
+  </div>
+
+  <nav class="navbar navbar-expand-lg sticky-top pv-navbar py-2" aria-label="Primary Navigation">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2 fw-bold" href="index.html">
+        <span class="pv-brand-badge">KG</span>
+        <span>PROJECT<span class="text-gradient">VERSE</span></span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="submit-project.html">Submit Project</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+        <div class="d-flex align-items-center gap-2 flex-wrap">
+          <button type="button" id="themeToggleBtn" class="btn btn-outline-secondary btn-sm rounded-pill px-3" aria-label="Toggle theme"></button>
+          <div id="navAuthMount" class="d-flex align-items-center gap-2"></div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main class="py-5">
+    <div class="container">
+      <nav aria-label="breadcrumb" class="mb-3">
+        <ol class="breadcrumb small">
+          <li class="breadcrumb-item"><a href="index.html" class="text-decoration-none">Home</a></li>
+          <li class="breadcrumb-item active" aria-current="page">Submit Project</li>
+        </ol>
+      </nav>
+
+      <div class="row g-4 align-items-start">
+        <div class="col-lg-7 reveal-on-scroll">
+          <div class="pv-card-static p-4 p-md-5">
+            <div class="mb-4">
+              <span class="pv-code-pill">PUBLISH BUILD</span>
+              <h1 class="h2 fw-bold mt-2 mb-1">Submit a Project</h1>
+              <p class="text-body-secondary small mb-0">Add a new software, AI/ML, or robotics project to PROJECTVERSE.</p>
+            </div>
+
+            <div id="submitAlert" class="alert d-none small" role="alert"></div>
+
+            <form id="submitProjectForm" class="needs-validation" novalidate>
+              <div class="row g-3">
+                <div class="col-12">
+                  <label for="projTitle" class="form-label fw-semibold">Project Title</label>
+                  <input type="text" class="form-control" id="projTitle" required minlength="3" placeholder="e.g., Smart AI Study Assistant" />
+                </div>
+                <div class="col-md-6">
+                  <label for="projCategory" class="form-label fw-semibold">Category</label>
+                  <select class="form-select" id="projCategory" required>
+                    <option value="Web & AI/ML">Web &amp; AI/ML</option>
+                    <option value="Full Stack Web">Full Stack Web</option>
+                    <option value="Robotics & Hardware">Robotics &amp; Hardware</option>
+                    <option value="Python & Data Science">Python &amp; Data Science</option>
+                  </select>
+                </div>
+                <div class="col-md-6">
+                  <label for="projStatus" class="form-label fw-semibold">Status</label>
+                  <input type="text" class="form-control" id="projStatus" value="Completed Build" required />
+                </div>
+                <div class="col-md-6">
+                  <label for="projAuthor" class="form-label fw-semibold">Author Name</label>
+                  <input type="text" class="form-control" id="projAuthor" value="Kajal Gupta" required />
+                </div>
+                <div class="col-md-6">
+                  <label for="projRole" class="form-label fw-semibold">Your Role</label>
+                  <input type="text" class="form-control" id="projRole" value="Software &amp; Frontend Developer" required />
+                </div>
+                <div class="col-12">
+                  <label for="projTags" class="form-label fw-semibold">Tech Stack Tags (comma-separated)</label>
+                  <input type="text" class="form-control" id="projTags" required placeholder="Bootstrap 5, JavaScript, Python, Node.js" />
+                </div>
+                <div class="col-12">
+                  <label for="projDesc" class="form-label fw-semibold">Project Description</label>
+                  <textarea class="form-control" id="projDesc" rows="4" required minlength="12" placeholder="Describe the problem solved, architecture, and key features..."></textarea>
+                </div>
+                <div class="col-12">
+                  <label for="projImage" class="form-label fw-semibold">Cover Image Path or URL (optional)</label>
+                  <input type="text" class="form-control" id="projImage" placeholder="images/project-default.svg or https://..." />
+                </div>
+                <div class="col-md-6">
+                  <label for="projGithub" class="form-label fw-semibold">GitHub Repository URL (optional)</label>
+                  <input type="url" class="form-control" id="projGithub" placeholder="https://github.com/kg414426900/..." />
+                </div>
+                <div class="col-md-6">
+                  <label for="projLive" class="form-label fw-semibold">Live Demo URL (optional)</label>
+                  <input type="url" class="form-control" id="projLive" placeholder="https://..." />
+                </div>
+              </div>
+
+              <button type="submit" class="btn btn-pv-gradient rounded-pill px-4 py-2 fw-semibold mt-4">
+                <i class="bi bi-cloud-upload me-1"></i> Publish to PROJECTVERSE
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <div class="col-lg-5 reveal-on-scroll delay-1">
+          <div class="pv-card-static p-4">
+            <span class="pv-code-pill mb-2">LIVE CARD PREVIEW</span>
+            <div class="pv-card overflow-hidden mt-2">
+              <img id="prevImg" src="images/project-default.svg" class="pv-project-thumb" alt="Project preview cover" />
+              <div class="p-4">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="pv-code-pill" id="prevCat">Web &amp; AI/ML</span>
+                  <small class="text-body-secondary" id="prevStatus">Completed Build</small>
+                </div>
+                <h2 class="h5 fw-bold" id="prevTitle">Your Project Title</h2>
+                <p class="small text-body-secondary" id="prevDesc">Start typing your description to preview how your project card will look in the Projects gallery.</p>
+                <div class="d-flex flex-wrap gap-1" id="prevTags">
+                  <span class="badge text-bg-secondary bg-opacity-25 text-body fw-normal">Bootstrap 5</span>
+                  <span class="badge text-bg-secondary bg-opacity-25 text-body fw-normal">JavaScript</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="pv-footer py-4 mt-5">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-3 small text-body-secondary">
+      <span>&copy; 2026 PROJECTVERSE · Kajal Gupta (JUET, Guna)</span>
+      <div class="d-flex gap-3">
+        <a href="index.html" class="text-decoration-none">Home</a>
+        <a href="projects.html" class="text-decoration-none">Projects</a>
+        <a href="dashboard.html" class="text-decoration-none">Dashboard</a>
+        <a href="contact.html" class="text-decoration-none">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const user = window.PVAuth.getCurrentUser();
+      if (user && user.name) {
+        document.getElementById("projAuthor").value = user.name;
+      }
+
+      const titleEl = document.getElementById("projTitle");
+      const catEl = document.getElementById("projCategory");
+      const statusEl = document.getElementById("projStatus");
+      const tagsEl = document.getElementById("projTags");
+      const descEl = document.getElementById("projDesc");
+      const imgEl = document.getElementById("projImage");
+      const prevImg = document.getElementById("prevImg");
+
+      function updatePreview() {
+        document.getElementById("prevTitle").textContent = titleEl.value.trim() || "Your Project Title";
+        document.getElementById("prevCat").textContent = catEl.value;
+        document.getElementById("prevStatus").textContent = statusEl.value.trim() || "Completed";
+        document.getElementById("prevDesc").textContent = descEl.value.trim() || "Start typing your description to preview how your project card will look.";
+        prevImg.src = imgEl.value.trim() || "images/project-default.svg";
+        const tags = tagsEl.value.split(",").map((s) => s.trim()).filter(Boolean);
+        document.getElementById("prevTags").innerHTML = (tags.length ? tags : ["Bootstrap 5", "JavaScript"])
+          .map((t) => `<span class="badge text-bg-secondary bg-opacity-25 text-body fw-normal">${window.PVApp.escapeHtml(t)}</span>`)
+          .join("");
+      }
+
+      [titleEl, catEl, statusEl, tagsEl, descEl, imgEl].forEach((el) => el.addEventListener("input", updatePreview));
+
+      const form = document.getElementById("submitProjectForm");
+      const alertBox = document.getElementById("submitAlert");
+
+      form.addEventListener("submit", async (e) => {
+        e.preventDefault();
+        alertBox.className = "alert d-none small";
+        if (!form.checkValidity()) {
+          form.classList.add("was-validated");
+          return;
+        }
+
+        const payload = {
+          title: titleEl.value.trim(),
+          category: catEl.value,
+          status: statusEl.value.trim(),
+          author: document.getElementById("projAuthor").value.trim(),
+          role: document.getElementById("projRole").value.trim(),
+          techTags: tagsEl.value.split(",").map((s) => s.trim()).filter(Boolean),
+          description: descEl.value.trim(),
+          image: imgEl.value.trim(),
+          githubUrl: document.getElementById("projGithub").value.trim(),
+          liveUrl: document.getElementById("projLive").value.trim()
+        };
+
+        const res = await window.PVApp.createProject(payload);
+        if (res.ok) {
+          alertBox.className = "alert alert-success small";
+          alertBox.innerHTML = 'Project published! <a href="projects.html" class="fw-bold">View in Projects Explorer</a> or <a href="dashboard.html" class="fw-bold">Dashboard</a>.';
+          window.PVApp.showToast("Project published to PROJECTVERSE!", "success");
+          form.reset();
+          form.classList.remove("was-validated");
+          updatePreview();
+        } else {
+          alertBox.className = "alert alert-danger small";
+          alertBox.textContent = res.message;
+        }
+      });
+    });
+  </script>
+</body>
+</html>

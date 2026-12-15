@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign Up — PROJECTVERSE | Kajal Gupta</title>
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/theme.js"></script>
+</head>
+<body>
+  <div id="scrollProgressBar" class="pv-scroll-progress" aria-hidden="true"></div>
+  <div class="pv-ambient-bg" aria-hidden="true">
+    <div class="pv-orb pv-orb-1"></div>
+    <div class="pv-orb pv-orb-3"></div>
+  </div>
+
+  <nav class="navbar navbar-expand-lg sticky-top pv-navbar py-2">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2 fw-bold" href="index.html">
+        <span class="pv-brand-badge">KG</span>
+        <span>PROJECT<span class="text-gradient">VERSE</span></span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="submit-project.html">Submit Project</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+        <div class="d-flex align-items-center gap-2">
+          <button type="button" id="themeToggleBtn" class="btn btn-outline-secondary btn-sm rounded-pill px-3" aria-label="Toggle theme"></button>
+          <div id="navAuthMount" class="d-flex align-items-center gap-2"></div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main class="py-5">
+    <div class="container">
+      <nav aria-label="breadcrumb" class="mb-3">
+        <ol class="breadcrumb small">
+          <li class="breadcrumb-item"><a href="index.html" class="text-decoration-none">Home</a></li>
+          <li class="breadcrumb-item active" aria-current="page">Sign Up</li>
+        </ol>
+      </nav>
+      <div class="row justify-content-center align-items-center g-4">
+        <div class="col-md-8 col-lg-6 reveal-on-scroll">
+          <div class="pv-card-static p-4 p-md-5">
+            <div class="d-flex align-items-center justify-content-between mb-3">
+              <div>
+                <span class="pv-code-pill">JOIN PROJECTVERSE</span>
+                <h1 class="h3 fw-bold mt-2 mb-1">Create Account</h1>
+                <p class="text-body-secondary small mb-0">Start publishing and tracking your projects.</p>
+              </div>
+              <div data-mascot-slot data-mascot-size="sm"></div>
+            </div>
+
+            <div id="signupAlert" class="alert d-none small" role="alert"></div>
+
+            <form id="signupForm" class="needs-validation" novalidate>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="signupName" class="form-label fw-semibold">Full Name</label>
+                  <input type="text" class="form-control" id="signupName" required minlength="2" placeholder="Kajal Gupta" />
+                </div>
+                <div class="col-md-6">
+                  <label for="signupUniversity" class="form-label fw-semibold">College / University</label>
+                  <input type="text" class="form-control" id="signupUniversity" placeholder="JUET, Guna" />
+                </div>
+                <div class="col-12">
+                  <label for="signupEmail" class="form-label fw-semibold">Email Address</label>
+                  <input type="email" class="form-control" id="signupEmail" required placeholder="you@example.com" />
+                </div>
+                <div class="col-12">
+                  <label for="signupRole" class="form-label fw-semibold">Role / Track</label>
+                  <input type="text" class="form-control" id="signupRole" placeholder="Software Developer &amp; AI/ML Enthusiast" />
+                </div>
+                <div class="col-md-6">
+                  <label for="signupPassword" class="form-label fw-semibold">Password</label>
+                  <input type="password" class="form-control" id="signupPassword" required minlength="6" placeholder="Min 6 characters" />
+                </div>
+                <div class="col-md-6">
+                  <label for="signupConfirm" class="form-label fw-semibold">Confirm Password</label>
+                  <input type="password" class="form-control" id="signupConfirm" required minlength="6" placeholder="Repeat password" />
+                </div>
+              </div>
+
+              <button type="submit" class="btn btn-pv-gradient w-100 rounded-pill py-2 fw-semibold mt-4">
+                Create Account <i class="bi bi-person-check ms-1"></i>
+              </button>
+            </form>
+
+            <div class="text-center mt-4 small">
+              Already have an account? <a href="login.html" class="fw-semibold text-decoration-none">Sign In</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="pv-footer py-4 mt-auto">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-3 small text-body-secondary">
+      <span>&copy; 2026 PROJECTVERSE · Kajal Gupta (JUET, Guna)</span>
+      <div class="d-flex gap-3">
+        <a href="index.html" class="text-decoration-none">Home</a>
+        <a href="projects.html" class="text-decoration-none">Projects</a>
+        <a href="contact.html" class="text-decoration-none">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const form = document.getElementById("signupForm");
+      const alertBox = document.getElementById("signupAlert");
+
+      form.addEventListener("submit", async (e) => {
+        e.preventDefault();
+        alertBox.className = "alert d-none small";
+        if (!form.checkValidity()) {
+          form.classList.add("was-validated");
+          return;
+        }
+        const pw = document.getElementById("signupPassword").value;
+        const cpw = document.getElementById("signupConfirm").value;
+        if (pw !== cpw) {
+          alertBox.className = "alert alert-danger small";
+          alertBox.textContent = "Passwords do not match.";
+          return;
+        }
+
+        const res = await window.PVAuth.signup({
+          name: document.getElementById("signupName").value,
+          university: document.getElementById("signupUniversity").value,
+          email: document.getElementById("signupEmail").value,
+          role: document.getElementById("signupRole").value,
+          password: pw
+        });
+
+        if (res.ok) {
+          alertBox.className = "alert alert-success small";
+          alertBox.textContent = "Account created! Opening your dashboard...";
+          setTimeout(() => { window.location.href = "dashboard.html"; }, 650);
+        } else {
+          alertBox.className = "alert alert-danger small";
+          alertBox.textContent = res.message;
+        }
+      });
+    });
+  </script>
+</body>
+</html>

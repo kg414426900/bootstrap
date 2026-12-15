@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="bgPV" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#060a18"/>
+      <stop offset="50%" stop-color="#111936"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <linearGradient id="gradPV" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="50%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bgPV)"/>
+  <circle cx="140" cy="95" r="130" fill="#8b5cf6" opacity="0.22"/>
+  <circle cx="670" cy="360" r="150" fill="#06b6d4" opacity="0.2"/>
+  <rect x="75" y="64" width="650" height="322" rx="22" fill="#091024" stroke="#312e81" stroke-width="2"/>
+  <rect x="95" y="84" width="610" height="46" rx="12" fill="#0e1733"/>
+  <rect x="112" y="95" width="26" height="24" rx="7" fill="url(#gradPV)"/>
+  <text x="125" y="111" text-anchor="middle" fill="#fff" font-family="sans-serif" font-weight="800" font-size="11">KG</text>
+  <text x="150" y="112" fill="#f8fafc" font-family="sans-serif" font-weight="700" font-size="15">PROJECTVERSE</text>
+  <rect x="562" y="95" width="126" height="24" rx="12" fill="url(#gradPV)"/>
+  <text x="625" y="111" text-anchor="middle" fill="#fff" font-family="sans-serif" font-weight="700" font-size="11">Bootstrap 5 + Node</text>
+
+  <rect x="95" y="150" width="190" height="210" rx="14" fill="#0e1630" stroke="#1e3a8a"/>
+  <circle cx="132" cy="186" r="18" fill="#3b82f6" opacity="0.22"/>
+  <text x="132" y="191" text-anchor="middle" fill="#60a5fa" font-family="monospace" font-weight="700" font-size="13">UI</text>
+  <text x="114" y="230" fill="#f8fafc" font-family="sans-serif" font-weight="700" font-size="14">Midnight UI</text>
+  <text x="114" y="252" fill="#94a3b8" font-family="sans-serif" font-size="11">Responsive grid,</text>
+  <text x="114" y="268" fill="#94a3b8" font-family="sans-serif" font-size="11">dark/light themes,</text>
+  <text x="114" y="284" fill="#94a3b8" font-family="sans-serif" font-size="11">modals &amp; toasts.</text>
+  <rect x="114" y="314" width="152" height="28" rx="14" fill="#172245"/>
+  <text x="190" y="332" text-anchor="middle" fill="#22d3ee" font-family="monospace" font-size="11">7 HTML Pages</text>
+
+  <rect x="305" y="150" width="190" height="210" rx="14" fill="#0e1630" stroke="#7c3aed"/>
+  <circle cx="342" cy="186" r="18" fill="#8b5cf6" opacity="0.24"/>
+  <text x="342" y="191" text-anchor="middle" fill="#c084fc" font-family="monospace" font-weight="700" font-size="13">API</text>
+  <text x="324" y="230" fill="#f8fafc" font-family="sans-serif" font-weight="700" font-size="14">Express REST</text>
+  <text x="324" y="252" fill="#94a3b8" font-family="sans-serif" font-size="11">Modular routes,</text>
+  <text x="324" y="268" fill="#94a3b8" font-family="sans-serif" font-size="11">JWT auth &amp; CRUD</text>
+  <text x="324" y="284" fill="#94a3b8" font-family="sans-serif" font-size="11">project management.</text>
+  <rect x="324" y="314" width="152" height="28" rx="14" fill="#2e1065"/>
+  <text x="400" y="332" text-anchor="middle" fill="#c084fc" font-family="monospace" font-size="11">/api/projects</text>
+
+  <rect x="515" y="150" width="190" height="210" rx="14" fill="#0e1630" stroke="#0891b2"/>
+  <circle cx="552" cy="186" r="18" fill="#06b6d4" opacity="0.24"/>
+  <text x="552" y="191" text-anchor="middle" fill="#22d3ee" font-family="monospace" font-weight="700" font-size="13">DB</text>
+  <text x="534" y="230" fill="#f8fafc" font-family="sans-serif" font-weight="700" font-size="14">Live Dashboard</text>
+  <text x="534" y="252" fill="#94a3b8" font-family="sans-serif" font-size="11">Submit builds,</text>
+  <text x="534" y="268" fill="#94a3b8" font-family="sans-serif" font-size="11">edit metadata &amp;</text>
+  <text x="534" y="284" fill="#94a3b8" font-family="sans-serif" font-size="11">contact inbox.</text>
+  <rect x="534" y="314" width="152" height="28" rx="14" fill="#083344"/>
+  <text x="610" y="332" text-anchor="middle" fill="#67e8f9" font-family="monospace" font-size="11">JWT Protected</text>
+</svg>

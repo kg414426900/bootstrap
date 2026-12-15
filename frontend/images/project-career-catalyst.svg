@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="bgCC" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#060a18"/>
+      <stop offset="55%" stop-color="#111a3a"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <linearGradient id="accentCC" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bgCC)"/>
+  <circle cx="690" cy="80" r="145" fill="#22d3ee" opacity="0.16"/>
+  <circle cx="110" cy="390" r="165" fill="#8b5cf6" opacity="0.2"/>
+  <rect x="70" y="55" width="660" height="340" rx="20" fill="#091024" stroke="#312e81" stroke-width="2"/>
+  <rect x="70" y="55" width="660" height="44" rx="20" fill="#0e1733"/>
+  <circle cx="104" cy="77" r="6" fill="#3b82f6"/>
+  <circle cx="126" cy="77" r="6" fill="#8b5cf6"/>
+  <circle cx="148" cy="77" r="6" fill="#22d3ee"/>
+  <rect x="240" y="67" width="320" height="20" rx="10" fill="#172245"/>
+  <text x="400" y="81" text-anchor="middle" fill="#a5f3fc" font-family="monospace" font-size="11">careercatalyst.portal/skills-roadmap</text>
+  <rect x="102" y="122" width="350" height="244" rx="14" fill="#0d152e" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="124" y="152" fill="#f8fafc" font-family="sans-serif" font-weight="700" font-size="16">Career Catalyst</text>
+  <text x="124" y="174" fill="#22d3ee" font-family="monospace" font-size="11">Academic-Industry Skill Mapping</text>
+  <text x="124" y="210" fill="#cbd5e1" font-family="sans-serif" font-size="12">Frontend Engineering</text>
+  <rect x="124" y="220" width="300" height="10" rx="5" fill="#172245"/>
+  <rect x="124" y="220" width="265" height="10" rx="5" fill="url(#accentCC)"/>
+  <text x="124" y="256" fill="#cbd5e1" font-family="sans-serif" font-size="12">AI / ML &amp; Data Structures</text>
+  <rect x="124" y="266" width="300" height="10" rx="5" fill="#172245"/>
+  <rect x="124" y="266" width="228" height="10" rx="5" fill="#8b5cf6"/>
+  <text x="124" y="302" fill="#cbd5e1" font-family="sans-serif" font-size="12">Internship Readiness</text>
+  <rect x="124" y="312" width="300" height="10" rx="5" fill="#172245"/>
+  <rect x="124" y="312" width="250" height="10" rx="5" fill="#22d3ee"/>
+  <rect x="476" y="122" width="222" height="244" rx="14" fill="#0d152e" stroke="#312e81" stroke-width="1.5"/>
+  <rect x="494" y="140" width="186" height="34" rx="10" fill="url(#accentCC)"/>
+  <text x="587" y="162" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-weight="700" font-size="13">AI Career Mentor</text>
+  <rect x="494" y="190" width="154" height="38" rx="10" fill="#172245"/>
+  <text x="506" y="213" fill="#e2e8f0" font-family="sans-serif" font-size="11">Suggest SDE internships</text>
+  <rect x="524" y="242" width="156" height="48" rx="10" fill="#2e1065" stroke="#8b5cf6"/>
+  <text x="536" y="262" fill="#ede9fe" font-family="sans-serif" font-size="11">Matched 6 roles for</text>
+  <text x="536" y="278" fill="#22d3ee" font-family="sans-serif" font-weight="700" font-size="11">B.Tech CSAIML!</text>
+  <rect x="494" y="308" width="186" height="36" rx="18" fill="#060a18" stroke="#312e81"/>
+  <text x="514" y="330" fill="#94a3b8" font-family="sans-serif" font-size="11">Ask about placement...</text>
+</svg>
